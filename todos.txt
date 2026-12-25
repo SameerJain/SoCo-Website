@@ -1,10 +1,3 @@
-add custom domain, maybe switch hosting if needed?
+put the current e-board on team.html, then link it in the menu again
 
-go thru all css in detail
-
-fix navbar for mobile 
-
-counter for days till next event 
-
-
-
+new readme screenshots

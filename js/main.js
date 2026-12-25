@@ -12,3 +12,9 @@ document.querySelectorAll('.card').forEach(card => {
         card.style.setProperty('--mouse-y', `${y}%`);
     });
 });
+
+// Open and close the menu on phones
+const navToggle = document.querySelector('.nav-toggle');
+navToggle.addEventListener('click', () => {
+    navToggle.setAttribute('aria-expanded', navToggle.getAttribute('aria-expanded') !== 'true');
+});

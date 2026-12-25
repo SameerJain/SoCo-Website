@@ -4,10 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The officers and faculty advisors of the UB Society and Computing Club.">
     <link rel="icon" type="image/x-icon" href="src/favicon.ico">
-    <title>UB Society and Computing Club - Team</title>
+    <title>Team - UB Society and Computing Club</title>
     <!--for special icons-->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&display=swap" rel="stylesheet">
     <link href="styles/reset.css" rel="stylesheet">
     <link href="styles/animations.css" rel="stylesheet">
     <link href="styles/navbar.css" rel="stylesheet">
@@ -21,13 +23,17 @@
     <div class="floating-element float-1"></div>
     <div class="floating-element float-2"></div>
 
+    <!--the navbar and footer are copied into every page, so change all four-->
     <nav class="navbar">
         <div class="navbar-content">
             <a href="index.html" class="logo">
-                <img src="src/SoCo_logo.png" alt="Club Logo">
+                <img src="src/SoCo_logo.png" alt="SoCo home">
                 University at Buffalo
             </a>
-            <div class="nav-links">
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
                 <a href="index.html">Home</a>
                 <a href="events.html">Events</a>
                 <a href="news.html">Tech News</a>
@@ -36,7 +42,7 @@
         </div>
     </nav>
 
-    <div class="team-container">
+    <main class="team-container">
         <div class="team-section">
             <h2 class="section-header">Student Leaders</h2>
             <div class="team-grid">
@@ -95,7 +101,7 @@
                 <!-- Sameer -->
                 <div class="team-card">
                     <img class="profile-image" src="src/sameer_image.jpg" alt="Student 4">
-                    <h3 class="member-name">Events Officer</h3>
+                    <h3 class="member-name">Sameer Jain</h3>
                     <p class="member-role">Events Officer</p>
                     <div class="contact-buttons">
                         <a href="https://www.linkedin.com/in/sameer-jain1/" class="contact-button linkedin">
@@ -130,14 +136,26 @@
                     <img class="profile-image" src="src/atri_image.jpg" alt="Faculty 2">
                     <h3 class="member-name">Atri Rudra</h3>
                     <p class="member-role">Faculty Advisor</p>
-                    <a href="atri@buffalo.edu" class="contact-button">
+                    <a href="mailto:atri@buffalo.edu" class="contact-button">
                         <i class="fas fa-envelope"></i>
                         Email
                     </a>
                 </div>
             </div>
         </div>
-    </div>
+    </main>
+
+    <footer class="site-footer">
+        <h2 class="cyan-title">Where to Find Us</h2>
+        <p>Most events are in Baldy or Davis Hall on North Campus. Each event lists its room.</p>
+        <div class="footer-links">
+            <a href="https://www.instagram.com/ub.soco/"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://discord.gg/kH6CWuK8bK"><i class="fab fa-discord"></i> Discord</a>
+            <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco"><i class="fas fa-users"></i> UBLinked</a>
+            <a href="mailto:ubsocietyandcomputing@gmail.com"><i class="fas fa-envelope"></i> Email us</a>
+            <a href="https://github.com/SameerJain/soco-website"><i class="fab fa-github"></i> Website code</a>
+        </div>
+    </footer>
 
     <script src="js/main.js"></script>
 </body>

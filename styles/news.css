@@ -1,15 +1,4 @@
 /* News Page Specific Styles */
-.news-container {
-    max-width: 1200px;
-    margin: 7rem auto 2rem;
-    padding: 0 2rem;
-}
-
-@media screen and (max-width: 576px) {
-    .news-container {
-        margin: 11rem auto 2rem;
-    }
-}
 
 .news-feed {
     display: flex;
@@ -79,13 +68,10 @@
     margin-bottom: 0.8rem;
     color: var(--light);
     font-weight: 600;
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
 }
 
 .news-description {
-    color: #888;
+    color: #aaa;
     font-size: 1rem;
     line-height: 1.6;
 }
@@ -103,36 +89,6 @@
     transform: translateX(5px);
 }
 
-
-
-
-
-/* Loading state for iframes */
-/*MIGHT NOT NEED THIS ANYMORE*/
-.article-preview {
-    opacity: 0;
-    transition: opacity 0.3s ease;
-}
-
-.article-preview[src] {
-    opacity: 1;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/*  */
 @media (max-width: 1024px) {
     .news-item {
         grid-template-columns: 200px 1fr auto;
@@ -140,27 +96,10 @@
 }
 
 @media (max-width: 768px) {
-    .news-container {
-        padding: 0 1rem;
-    }
-
     .news-item {
         grid-template-columns: 1fr;
-        gap: 1.5rem;
-        text-align: center;
-    }
-
-    .news-meta {
-        align-items: center;
-    }
-
-    .news-date {
-        text-align: center;
-    }
-
-    .news-preview {
-        max-width: 400px;
-        margin: 0 auto;
+        gap: 1rem;
+        padding: 1.5rem;
     }
 
     .news-arrow {

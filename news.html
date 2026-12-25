@@ -1,11 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tech news worth talking about, picked by the UB Society and Computing Club.">
     <link rel="icon" type="image/x-icon" href="src/favicon.ico">
-    <title>UB Society and Computing Club - News</title>
+    <title>Tech News - UB Society and Computing Club</title>
+    <!--for special icons-->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&display=swap" rel="stylesheet">
     <link href="styles/reset.css" rel="stylesheet">
     <link href="styles/animations.css" rel="stylesheet">
     <link href="styles/navbar.css" rel="stylesheet">
@@ -13,37 +17,170 @@
     <link href="styles/components.css" rel="stylesheet">
     <link href="styles/news.css" rel="stylesheet">
 </head>
+
 <body>
     <div class="background"></div>
     <div class="floating-element float-1"></div>
     <div class="floating-element float-2"></div>
 
+    <!--the navbar and footer are copied into every page, so change all four-->
     <nav class="navbar">
         <div class="navbar-content">
             <a href="index.html" class="logo">
-                <img src="src/SoCo_logo.png" alt="Club Logo">
+                <img src="src/SoCo_logo.png" alt="SoCo home">
                 University at Buffalo
             </a>
-            <div class="nav-links">
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
                 <a href="index.html">Home</a>
                 <a href="events.html">Events</a>
-                <a href="news.html">Tech News</a>
+                <a href="news.html" aria-current="page">Tech News</a>
                 <a href="https://docs.google.com/forms/d/e/1FAIpQLSdxAxMhamFvg362sXleSBD91aCVE0qPyPxgNI4Y5SPbtRxJkA/viewform?usp=sf_link">E-Board Interest Form</a>
             </div>
         </div>
     </nav>
 
-    <div class="news-container">
-        <!--Theres technically no backend, im just using html classes for each and the js for the mouse hover is on the bottom. Evntually it will be needed as there is no way to manage such a long file-->
+    <main class="news-container">
         <h1 class="section-header">Latest News</h1>
-        
+        <!--newest first. to add one, copy a block. the picture is optional-->
         <div class="news-feed">
-            
-            <a href="https://www.carscoops.com/2025/03/tesla-sales-falling-off-a-cliff-globally-including-germany-australia-and-china/" class="news-item" target="_blank">
+            <a href="https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Dec 24, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">New data center protections signed into law by NY Gov. Hochul</h2>
+                    <p class="news-description">ABC7 New York</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://www.wshu.org/connecticut-news/2026-12-10/2026-tech-recap-ai-cybersecurity-social-media" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Dec 10, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">2026 tech recap: The year of AI, cybersecurity and social media</h2>
+                    <p class="news-description">Jeniece Roman - WSHU</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Dec 09, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">One year on, has Australia’s social media ban for under-16s worked?</h2>
+                    <p class="news-description">Leena Fraihat - Al Jazeera</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://ppgbuffalo.org/news-and-events/news/article:publicgoodpodcast-data-centers/" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Nov 10, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">AI Data Centers Want Buffalo’s Power. Residents Say No.</h2>
+                    <p class="news-description">The Public Good Podcast - Partnership for the Public Good</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://fpf.org/blog/back-in-the-chat-california-and-new-york-take-diverging-paths-in-second-wave-of-chatbot-regulations/" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Oct 29, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">Back in the Chat: California and New York Take Diverging Paths in Second Wave of Chatbot Regulations</h2>
+                    <p class="news-description">Justine Gluck - Future of Privacy Forum</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://www.eff.org/deeplinks/2026/10/two-states-can-now-restrict-social-media-access-heres-what-do-next" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Oct 23, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">Two States Can Now Restrict Social Media Access—Here’s What To Do Next</h2>
+                    <p class="news-description">Joe Mullin - Electronic Frontier Foundation</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Oct 21, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">Patch the Planet: global response coordination as agents uncover critical vulnerabilities</h2>
+                    <p class="news-description">OpenAI</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://news.berkeley.edu/2026/10/09/using-ai-for-just-10-minutes-erodes-your-ability-to-persist-at-hard-things/" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Oct 09, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">Study explores how AI use affects performance on math and reasoning tasks</h2>
+                    <p class="news-description">Jason Pohl - UC Berkeley News</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://www.route-fifty.com/artificial-intelligence/2026/07/new-york-governor-signs-nations-first-moratorium-large-data-centers/414752/" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Jul 14, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">New York governor signs nation’s first moratorium on large data centers</h2>
+                    <p class="news-description">Chris Teale - Route Fifty</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://techcrunch.com/2026/01/23/heres-whats-you-should-know-about-the-us-tiktok-deal" class="news-item" target="_blank" rel="noopener">
+                <div class="news-meta">
+                    <div class="news-date">Jan 23, 2026</div>
+                </div>
+                <div class="news-content">
+                    <h2 class="news-title">Here’s what you should know about the US TikTok deal</h2>
+                    <p class="news-description">Lauren Forristal and Amanda Silberling - TechCrunch</p>
+                </div>
+                <div class="news-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="https://www.carscoops.com/2025/03/tesla-sales-falling-off-a-cliff-globally-including-germany-australia-and-china/" class="news-item" target="_blank" rel="noopener">
                 <div class="news-meta">
                     <div class="news-date">Mar 06, 2025</div>
                     <div class="news-preview">
-                        <img src="src/news_src/tesla-sales.webp" alt="First Meeting Preview" class="article-preview-image">
+                        <img src="src/news_src/tesla-sales.webp" alt="" class="article-preview-image" loading="lazy">
                     </div>
                 </div>
                 <div class="news-content">
@@ -55,11 +192,11 @@
                 </div>
             </a>
 
-            <a href="https://www.psypost.org/tiktoks-algorithm-exhibited-pro-republican-bias-during-2024-presidential-race-study-finds/" class="news-item" target="_blank">
+            <a href="https://www.psypost.org/tiktoks-algorithm-exhibited-pro-republican-bias-during-2024-presidential-race-study-finds/" class="news-item" target="_blank" rel="noopener">
                 <div class="news-meta">
                     <div class="news-date">Feb 04, 2025</div>
                     <div class="news-preview">
-                        <img src="src/news_src/tiktok_algorithm.webp" alt="First Meeting Preview" class="article-preview-image">
+                        <img src="src/news_src/tiktok_algorithm.webp" alt="" class="article-preview-image" loading="lazy">
                     </div>
                 </div>
                 <div class="news-content">
@@ -70,13 +207,12 @@
                     <i class="fas fa-arrow-right"></i>
                 </div>
             </a>
-            
-            <a href="https://www.bbc.com/news/articles/c5yv5976z9po" class="news-item" target="_blank">
+
+            <a href="https://www.bbc.com/news/articles/c5yv5976z9po" class="news-item" target="_blank" rel="noopener">
                 <div class="news-meta">
                     <div class="news-date">Jan 29, 2025</div>
                     <div class="news-preview">
-                        <!--for now this is all very manual,images are saved in src folder, adding auto images from sites takes more implementation-->
-                        <img src="src/news_src/deepseek.webp" alt="First Meeting Preview" class="article-preview-image">
+                        <img src="src/news_src/deepseek.webp" alt="" class="article-preview-image" loading="lazy">
                     </div>
                 </div>
                 <div class="news-content">
@@ -87,14 +223,12 @@
                     <i class="fas fa-arrow-right"></i>
                 </div>
             </a>
-            
-            
 
-            <a href="https://variety.com/2025/global/news/president-joe-biden-warns-big-tech-social-media-manipulation-final-address-elon-musk-donald-trump-1236275530/" class="news-item" target="_blank">
+            <a href="https://variety.com/2025/global/news/president-joe-biden-warns-big-tech-social-media-manipulation-final-address-elon-musk-donald-trump-1236275530/" class="news-item" target="_blank" rel="noopener">
                 <div class="news-meta">
                     <div class="news-date">Jan 15, 2025</div>
                     <div class="news-preview">
-                        <img src="src/news_src/president-biden.webp" alt="First Meeting Preview" class="article-preview-image">
+                        <img src="src/news_src/president-biden.webp" alt="" class="article-preview-image" loading="lazy">
                     </div>
                 </div>
                 <div class="news-content">
@@ -106,26 +240,37 @@
                 </div>
             </a>
 
-            <a href="https://www.theverge.com/2025/1/7/24338305/meta-mark-zuckerberg-moving-meta-moderators-texas-california-bias" class="news-item" target="_blank">
+            <a href="https://www.theverge.com/2025/1/7/24338305/meta-mark-zuckerberg-moving-meta-moderators-texas-california-bias" class="news-item" target="_blank" rel="noopener">
                 <div class="news-meta">
                     <div class="news-date">Jan 07, 2025</div>
                     <div class="news-preview">
-                        <img src="src/news_src/zuckerberg.webp" alt="First Meeting Preview" class="article-preview-image">
+                        <img src="src/news_src/zuckerberg.webp" alt="" class="article-preview-image" loading="lazy">
                     </div>
                 </div>
                 <div class="news-content">
                     <h2 class="news-title">Zuckerberg says he’s moving Meta moderators to Texas because California seems too ‘biased’</h2>
-                    <p class="news-description"> Jay Peters - The Verge</p>
+                    <p class="news-description">Jay Peters - The Verge</p>
                 </div>
                 <div class="news-arrow">
                     <i class="fas fa-arrow-right"></i>
                 </div>
             </a>
-
-
         </div>
-    </div>
+    </main>
+
+    <footer class="site-footer">
+        <h2 class="cyan-title">Where to Find Us</h2>
+        <p>Most events are in Baldy or Davis Hall on North Campus. Each event lists its room.</p>
+        <div class="footer-links">
+            <a href="https://www.instagram.com/ub.soco/"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://discord.gg/kH6CWuK8bK"><i class="fab fa-discord"></i> Discord</a>
+            <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco"><i class="fas fa-users"></i> UBLinked</a>
+            <a href="mailto:ubsocietyandcomputing@gmail.com"><i class="fas fa-envelope"></i> Email us</a>
+            <a href="https://github.com/SameerJain/soco-website"><i class="fab fa-github"></i> Website code</a>
+        </div>
+    </footer>
 
     <script src="js/main.js"></script>
 </body>
+
 </html>

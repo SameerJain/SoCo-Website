@@ -35,8 +35,16 @@ A modern informational website for the University at Buffalo Society and Computi
 │   ├── events_src/         # Event images
 │   └── news_src/           # News article thumbnails
 └── js/
-    └── main.js             # JavaScript functionality
+    ├── events-data.js      # Every event, newest first
+    ├── events.js           # Draws the events, the next event and the countdown
+    └── main.js             # Card glow and the phone menu
 ```
+
+## Updating the site
+
+- **Events:** add a block to the top of `js/events-data.js`. The home page, the countdown and the semester lists update from the date.
+- **News:** copy a block in `news.html`.
+- **Menu and footer:** they are copied into all four pages, so change each one.
 
 ## CSS Structure
 
