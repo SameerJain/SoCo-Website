@@ -4,6 +4,7 @@
         "title": "New data center protections signed into law by NY Gov. Hochul",
         "source": "ABC7 New York",
         "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/",
+        "summary": "Gov. Kathy Hochul has signed legislation imposing new regulations on large-scale data centers in New York, requiring developers to cover more of their energy costs, meet renewable energy standards and provide financial benefits to communities hosting the facilities.",
         "image": "https://cdn.abcotvs.com/dip/images/20193176_122426-wabc-ap-hochul-file-img.jpg?w=1600"
     },
     {
@@ -11,6 +12,7 @@
         "title": "2026 tech recap: The year of AI, cybersecurity and social media",
         "source": "Jeniece Roman - WSHU",
         "url": "https://www.wshu.org/connecticut-news/2026-12-10/2026-tech-recap-ai-cybersecurity-social-media",
+        "summary": "Data privacy, surveillance and artificial intelligence were all standout topics this year, both nationally and within the region.",
         "image": "https://npr.brightspotcdn.com/dims4/default/23b68ee/2147483647/strip/true/crop/8640x4536+0+793/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Ff3%2F83%2Fdad705cb41e88a4c942e7d1aba14%2Fap25147742416269.jpg"
     },
     {
@@ -18,6 +20,7 @@
         "title": "One year on, has Australia’s social media ban for under-16s worked?",
         "source": "Leena Fraihat - Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked",
+        "summary": "In a world-first social media ban, countries globally pattern after Australia's move.",
         "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c4f464b6-1796850932.jpg?resize=1920%2C1440"
     },
     {
@@ -25,6 +28,7 @@
         "title": "AI Data Centers Want Buffalo’s Power. Residents Say No.",
         "source": "The Public Good Podcast - Partnership for the Public Good",
         "url": "https://ppgbuffalo.org/news-and-events/news/article:publicgoodpodcast-data-centers/",
+        "summary": "In the latest episode of The Public Good podcast, Bridge Rauch of the Clean Air Coalition of Western New York joined PPG Director Andrea Ó Súilleabháin to explain what is being proposed locally and what communities can do about it. Rauch said data centers have grown from small",
         "image": "https://ppgbuffalo.org/cache/images/cd320341c0ff20817c6e3f6959f6c705.png"
     },
     {
@@ -32,6 +36,7 @@
         "title": "Back in the Chat: California and New York Take Diverging Paths in Second Wave of Chatbot Regulations",
         "source": "Justine Gluck - Future of Privacy Forum",
         "url": "https://fpf.org/blog/back-in-the-chat-california-and-new-york-take-diverging-paths-in-second-wave-of-chatbot-regulations/",
+        "summary": "This week, New York Governor Kathy Hochul signed S 9051B into law, establishing sweeping new restrictions on AI companion chatbot features deemed unsafe for minors. The move comes just over a month after California Governor Gavin Newsom signed SB 1119, a comprehensive new chatbot law. California and New York,…",
         "image": "https://fpf.org/wp-content/uploads/2026/10/shutterstock_2671995353-1-2-scaled-e1793295720842.jpg"
     },
     {
@@ -39,6 +44,7 @@
         "title": "Two States Can Now Restrict Social Media Access—Here’s What To Do Next",
         "source": "Joe Mullin - Electronic Frontier Foundation",
         "url": "https://www.eff.org/deeplinks/2026/10/two-states-can-now-restrict-social-media-access-heres-what-do-next",
+        "summary": "Last week, two federal appeals courts issued opinions that will allow Florida and Georgia to start enforcing laws that will age-gate and block young people from accessing social media. The laws do not adequately respect minors’ rights to play, speak, and learn online. More fundamentally, these laws...",
         "image": "https://www.eff.org/files/banner_library/ageverificationbanner-2.png"
     },
     {
@@ -46,6 +52,7 @@
         "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
         "source": "OpenAI",
         "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
+        "summary": "Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source.",
         "image": "https://images.ctfassets.net/kftzwdyauwt9/xq2rRszwLvIAxOynZi2qa/b1cf094a0d095f67821bf4b8cfaba0b9/coordinated-disclosure-of-critical-vulnerabilities-social.png?w=1600&h=900&fit=fill"
     },
     {
@@ -53,6 +60,7 @@
         "title": "Study explores how AI use affects performance on math and reasoning tasks",
         "source": "Jason Pohl - UC Berkeley News",
         "url": "https://news.berkeley.edu/2026/10/09/using-ai-for-just-10-minutes-erodes-your-ability-to-persist-at-hard-things/",
+        "summary": "A UC Berkeley researcher co-authored a study that raises profound questions about how we interact with artificial intelligence in education — and daily life.",
         "image": "https://news.berkeley.edu/wp-content/uploads/2026/10/sanket-mishra-qAKPcrIcRG8-unsplash-scaled.jpg"
     },
     {
@@ -60,6 +68,7 @@
         "title": "New York governor signs nation’s first moratorium on large data centers",
         "source": "Chris Teale - Route Fifty",
         "url": "https://www.route-fifty.com/artificial-intelligence/2026/07/new-york-governor-signs-nations-first-moratorium-large-data-centers/414752/",
+        "summary": "Kathy Hochul said the one-year ban on hyperscale data centers comes alongside an effort to establish standards for their development and prevent residents footing the bill.",
         "image": "https://cdn.route-fifty.com/media/img/cd/2026/07/14/20260714_NY_Kena_Betancur/open-graph.jpg"
     },
     {
@@ -67,6 +76,7 @@
         "title": "Here’s what you should know about the US TikTok deal",
         "source": "Lauren Forristal and Amanda Silberling - TechCrunch",
         "url": "https://techcrunch.com/2026/01/23/heres-whats-you-should-know-about-the-us-tiktok-deal",
+        "summary": "A number of investors are competing for the opportunity to purchase the app, and if a deal were to go through, the platform's U.S. business could have its valuation soar to upward of $60 billion. As TikTok's future remains uncertain, a number of prominent moguls and companies are competing for the opportunity to purchase the app.",
         "image": "https://techcrunch.com/wp-content/uploads/2023/03/tiktok-us-flag.jpg?resize=1200,770"
     },
     {
@@ -74,6 +84,7 @@
         "title": "What to know about online age verification laws",
         "source": "Barbara Ortutay - Associated Press",
         "url": "https://www.clickorlando.com/news/politics/2025/06/27/what-to-know-about-online-age-verification-laws/",
+        "summary": "The Supreme Court has upheld a Texas law aimed at blocking children under 18 from seeing online pornography by verifying people’s ages online.",
         "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/OAUPDXCWDBF5PAL53Y5GUUUSMM.jpg?api_key=clickorlando_488cff2bcc157b2e"
     },
     {
@@ -81,6 +92,7 @@
         "title": "Tesla Sales Fall Off A Cliff Globally, Including Germany, Australia, And China",
         "source": "Brad Anderson - Carscoops",
         "url": "https://www.carscoops.com/2025/03/tesla-sales-falling-off-a-cliff-globally-including-germany-australia-and-china/",
+        "summary": "German sales were down by a massive 76.3% last month, with Australia posting a similar 71.9% decline",
         "image": "src/news_src/tesla-sales.webp"
     },
     {
@@ -88,6 +100,7 @@
         "title": "TikTok’s algorithm exhibited pro-Republican bias during 2024 presidential race, study finds",
         "source": "Eric W. Dolan - Psypost",
         "url": "https://www.psypost.org/tiktoks-algorithm-exhibited-pro-republican-bias-during-2024-presidential-race-study-finds/",
+        "summary": "A study found TikTok's algorithm recommended more Republican-aligned content during the 2024 US election. Republican accounts saw more like-minded content, while Democratic accounts were shown more opposing views. This suggests a pro-Republican skew.",
         "image": "src/news_src/tiktok_algorithm.webp"
     },
     {
@@ -95,6 +108,7 @@
         "title": "DeepSeek: The Chinese AI app that has the world talking",
         "source": "Kelly Ng, Brandon Drenon, Tom Gerken and Marc Cieslak - BBC News",
         "url": "https://www.bbc.com/news/articles/c5yv5976z9po",
+        "summary": "A Chinese startup has built a low-cost AI model using less technologically advanced chips.",
         "image": "src/news_src/deepseek.webp"
     },
     {
@@ -102,6 +116,7 @@
         "title": "President Joe Biden Warns of Big Tech and Social Media Manipulation in Final Address: ‘The Truth Is Smothered by Lies Told for Power and for Profit’",
         "source": "Jack Dunn - Variety",
         "url": "https://variety.com/2025/global/news/president-joe-biden-warns-big-tech-social-media-manipulation-final-address-elon-musk-donald-trump-1236275530/",
+        "summary": "In his final address, President Joe Biden delivered a warning against the dangers of big tech and a social media landscape without a fact-checking.",
         "image": "src/news_src/president-biden.webp"
     },
     {
@@ -109,6 +124,7 @@
         "title": "Zuckerberg says he’s moving Meta moderators to Texas because California seems too ‘biased’",
         "source": "Jay Peters - The Verge",
         "url": "https://www.theverge.com/2025/1/7/24338305/meta-mark-zuckerberg-moving-meta-moderators-texas-california-bias",
+        "summary": "The plan is part of many content moderation changes Meta is making.",
         "image": "src/news_src/zuckerberg.webp"
     }
 ]

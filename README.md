@@ -54,7 +54,7 @@ A modern informational website for the University at Buffalo Society and Computi
 - **Events:** add a block to the top of `js/events-data.js`. The home page, the countdown and the semester lists update from the date.
 - **Slides:** save a PDF as `slides/<event date>.pdf`, like `slides/2026-11-05.pdf`, and add `slides: true` to the event. Use a PDF and not a Google Slides link, so nobody can edit it. Take out sign-up and attendance codes first.
 - **Write-ups:** save the article as `write-ups/<event date>.html` and add `article: "Its title"` to the event. It's only the article's own HTML, so copy an old one.
-- **News:** stories that [SoCo Bot](https://github.com/SameerJain/soco-bot) posts in Discord show up by themselves. To add one of our own, copy a block in `news.json`. The bot posts it in Discord too if it's from the last 30 days.
+- **News:** stories that [SoCo Bot](https://github.com/SameerJain/soco-bot) posts in Discord show up by themselves. To add one of our own, copy a block in `news.json`. The bot posts it in Discord too if it's from the last 30 days. `summary` is the text shown under the headline.
 - **Google Site:** it shows `events.html`, `slides.html` and `news-feed.html` from this site, so it updates by itself. Don't rename or delete those files.
 - **Menu and footer:** they are copied into all six pages, so change each one.
 - **Trying it on your computer:** opening a file by double-clicking won't load the news or write-ups. Run `python -m http.server` in this folder and go to http://localhost:8000.

@@ -21,12 +21,14 @@ function newsItem(story) {
         <div class="news-content">
             <h2 class="news-title"></h2>
             <p class="news-description"></p>
+            <p class="news-source"></p>
         </div>
         <div class="news-arrow"><i class="fas fa-arrow-right"></i></div>`;
     item.querySelector('.news-date').textContent =
         story.when.toLocaleDateString('en-US', { month: 'short', day: '2-digit', year: 'numeric' });
     item.querySelector('.news-title').textContent = story.title;
-    item.querySelector('.news-description').textContent = story.source;
+    item.querySelector('.news-description').textContent = story.summary ?? '';
+    item.querySelector('.news-source').textContent = story.source;
     // the logo stands in for a picture that's missing or won't load
     const picture = item.querySelector('img');
     picture.addEventListener('error', () => { picture.src = LOGO; }, { once: true });
