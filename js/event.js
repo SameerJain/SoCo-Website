@@ -17,7 +17,8 @@ function addSection(id, title, html) {
 
 async function showWriteUp() {
     const response = await fetch(`write-ups/${day(shown)}.html`);
-    addSection('write-up', shown.article, response.ok ? await response.text() : '<p>The write-up didn\'t load. Try again in a minute.</p>');
+    const label = '<p class="note">A short summary, written in December 2026 from our slides and notes.</p>';
+    addSection('write-up', shown.article, response.ok ? label + await response.text() : '<p>The write-up didn\'t load. Try again in a minute.</p>');
 }
 
 async function drawSlide(slide, pdf, number) {
