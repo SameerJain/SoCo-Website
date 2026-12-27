@@ -23,7 +23,7 @@
     <div class="floating-element float-1"></div>
     <div class="floating-element float-2"></div>
 
-    <!--the navbar and footer are copied into every page, so change all four-->
+    <!--the navbar and footer are copied into every page, so change all six-->
     <nav class="navbar">
         <div class="navbar-content">
             <a href="index.html" class="logo">
@@ -36,6 +36,7 @@
             <div class="nav-links" id="nav-links">
                 <a href="index.html">Home</a>
                 <a href="events.html">Events</a>
+                <a href="slides.html">Slides</a>
                 <a href="news.html" aria-current="page">Tech News</a>
                 <a href="https://docs.google.com/forms/d/e/1FAIpQLSdxAxMhamFvg362sXleSBD91aCVE0qPyPxgNI4Y5SPbtRxJkA/viewform?usp=sf_link">E-Board Interest Form</a>
             </div>
@@ -44,218 +45,9 @@
 
     <main class="news-container">
         <h1 class="section-header">Latest News</h1>
-        <!--stories we picked ourselves. js/news.js adds the ones SoCo Bot posts in Discord and sorts them all by date.
-            to add one, copy a block. the picture is optional-->
+        <!--js/news.js fills this in with the stories in news.json and the ones SoCo Bot posts in Discord-->
         <div class="news-feed">
-            <a href="https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Dec 24, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">New data center protections signed into law by NY Gov. Hochul</h2>
-                    <p class="news-description">ABC7 New York</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://www.wshu.org/connecticut-news/2026-12-10/2026-tech-recap-ai-cybersecurity-social-media" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Dec 10, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">2026 tech recap: The year of AI, cybersecurity and social media</h2>
-                    <p class="news-description">Jeniece Roman - WSHU</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Dec 09, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">One year on, has Australia’s social media ban for under-16s worked?</h2>
-                    <p class="news-description">Leena Fraihat - Al Jazeera</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://ppgbuffalo.org/news-and-events/news/article:publicgoodpodcast-data-centers/" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Nov 10, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">AI Data Centers Want Buffalo’s Power. Residents Say No.</h2>
-                    <p class="news-description">The Public Good Podcast - Partnership for the Public Good</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://fpf.org/blog/back-in-the-chat-california-and-new-york-take-diverging-paths-in-second-wave-of-chatbot-regulations/" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Oct 29, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">Back in the Chat: California and New York Take Diverging Paths in Second Wave of Chatbot Regulations</h2>
-                    <p class="news-description">Justine Gluck - Future of Privacy Forum</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://www.eff.org/deeplinks/2026/10/two-states-can-now-restrict-social-media-access-heres-what-do-next" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Oct 23, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">Two States Can Now Restrict Social Media Access—Here’s What To Do Next</h2>
-                    <p class="news-description">Joe Mullin - Electronic Frontier Foundation</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Oct 21, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">Patch the Planet: global response coordination as agents uncover critical vulnerabilities</h2>
-                    <p class="news-description">OpenAI</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://news.berkeley.edu/2026/10/09/using-ai-for-just-10-minutes-erodes-your-ability-to-persist-at-hard-things/" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Oct 09, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">Study explores how AI use affects performance on math and reasoning tasks</h2>
-                    <p class="news-description">Jason Pohl - UC Berkeley News</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://www.route-fifty.com/artificial-intelligence/2026/07/new-york-governor-signs-nations-first-moratorium-large-data-centers/414752/" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Jul 14, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">New York governor signs nation’s first moratorium on large data centers</h2>
-                    <p class="news-description">Chris Teale - Route Fifty</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://techcrunch.com/2026/01/23/heres-whats-you-should-know-about-the-us-tiktok-deal" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Jan 23, 2026</div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">Here’s what you should know about the US TikTok deal</h2>
-                    <p class="news-description">Lauren Forristal and Amanda Silberling - TechCrunch</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://www.carscoops.com/2025/03/tesla-sales-falling-off-a-cliff-globally-including-germany-australia-and-china/" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Mar 06, 2025</div>
-                    <div class="news-preview">
-                        <img src="src/news_src/tesla-sales.webp" alt="" class="article-preview-image" loading="lazy">
-                    </div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">Tesla Sales Fall Off A Cliff Globally, Including Germany, Australia, And China</h2>
-                    <p class="news-description">Brad Anderson - Carscoops</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://www.psypost.org/tiktoks-algorithm-exhibited-pro-republican-bias-during-2024-presidential-race-study-finds/" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Feb 04, 2025</div>
-                    <div class="news-preview">
-                        <img src="src/news_src/tiktok_algorithm.webp" alt="" class="article-preview-image" loading="lazy">
-                    </div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">TikTok’s algorithm exhibited pro-Republican bias during 2024 presidential race, study finds</h2>
-                    <p class="news-description">Eric W. Dolan - Psypost</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://www.bbc.com/news/articles/c5yv5976z9po" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Jan 29, 2025</div>
-                    <div class="news-preview">
-                        <img src="src/news_src/deepseek.webp" alt="" class="article-preview-image" loading="lazy">
-                    </div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">DeepSeek: The Chinese AI app that has the world talking</h2>
-                    <p class="news-description">Kelly Ng, Brandon Drenon, Tom Gerken and Marc Cieslak - BBC News</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://variety.com/2025/global/news/president-joe-biden-warns-big-tech-social-media-manipulation-final-address-elon-musk-donald-trump-1236275530/" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Jan 15, 2025</div>
-                    <div class="news-preview">
-                        <img src="src/news_src/president-biden.webp" alt="" class="article-preview-image" loading="lazy">
-                    </div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">President Joe Biden Warns of Big Tech and Social Media Manipulation in Final Address: ‘The Truth Is Smothered by Lies Told for Power and for Profit’</h2>
-                    <p class="news-description">Jack Dunn - Variety</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
-
-            <a href="https://www.theverge.com/2025/1/7/24338305/meta-mark-zuckerberg-moving-meta-moderators-texas-california-bias" class="news-item" target="_blank" rel="noopener">
-                <div class="news-meta">
-                    <div class="news-date">Jan 07, 2025</div>
-                    <div class="news-preview">
-                        <img src="src/news_src/zuckerberg.webp" alt="" class="article-preview-image" loading="lazy">
-                    </div>
-                </div>
-                <div class="news-content">
-                    <h2 class="news-title">Zuckerberg says he’s moving Meta moderators to Texas because California seems too ‘biased’</h2>
-                    <p class="news-description">Jay Peters - The Verge</p>
-                </div>
-                <div class="news-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-            </a>
+            <p>The stories are in <a href="https://discord.gg/kH6CWuK8bK" target="_blank" rel="noopener">our Discord</a>.</p>
         </div>
     </main>
 
