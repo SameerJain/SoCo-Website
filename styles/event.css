@@ -12,6 +12,11 @@
     scroll-margin-top: 6rem; /* clears the menu */
 }
 
+/* so a link straight to the slides can scroll all the way before they're in */
+#slides {
+    min-height: 100vh;
+}
+
 #write-up {
     max-width: 70ch;
     margin-inline: auto;

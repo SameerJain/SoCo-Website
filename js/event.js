@@ -10,8 +10,8 @@ function addSection(id, title, html) {
     section.id = id;
     section.innerHTML = `<h2 class="section-title">${title}</h2>${html}`;
     eventPage.append(section);
-    // the browser looked for this section before it was here
-    if (location.hash === `#${id}`) section.scrollIntoView();
+    // the browser looked for the linked section before it was here
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
     return section;
 }
 
