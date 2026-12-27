@@ -1,155 +1,139 @@
+/* SEMESTERS: bars in the logo's two colors, taking turns, so a new year needs no new color */
 .year-header {
-    font-size: 1.8rem;
-    font-weight: 700;
-    text-align: center;
-    margin: 2rem 0;
-    padding: 1rem;
-    background: rgba(255, 255, 255, 0.03);
-    border-radius: 20px;
-    border: 1px solid;
-    cursor: pointer;
+    margin-top: 0.35rem;
+    padding: 0.7rem clamp(0.8rem, 2vw, 1.5rem);
+    font-size: clamp(1.5rem, 3.6vw, 2.75rem);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
 }
 
-/* the logo's two colors take turns, so a new year needs no new color */
-.year-header.year-odd {
-    color: var(--primary);
-    border-color: rgba(64, 224, 208, 0.35);
+.year-header:hover {
+    background: var(--white);
 }
 
-.year-header.year-even {
-    color: #e872b8;
-    border-color: rgba(232, 114, 184, 0.35);
-}
-
+/* ONE EVENT */
 .event-card {
-    background: rgba(255, 255, 255, 0.03);
-    border-radius: 20px;
-    padding: 2.5rem;
-    margin: 2rem 0;
-    border: 1px solid rgba(64, 224, 208, 0.1);
-    backdrop-filter: blur(10px);
     display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
-    gap: 2rem;
-    transition: all 0.3s ease;
+    grid-template-columns: minmax(0, 1fr); /* long words break instead of pushing the page wider */
+    gap: 1rem var(--gap);
+    padding-block: clamp(1.5rem, 3.5vw, 2.75rem);
 }
 
-.event-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 35px rgba(64, 224, 208, 0.15), 0 5px 15px rgba(0, 0, 0, 0.3);
+.event-card + .event-card {
+    border-top: 2px solid var(--line);
 }
 
-.event-info {
-    text-align: center;
+/* the whole flyer, never cropped */
+.event-image {
+    width: auto;
+    max-height: 24rem;
 }
 
-.event-type {
-    color: var(--primary);
-    font-weight: 600;
-    font-size: 1.2rem;
-    margin-bottom: 1rem;
-}
-
-.event-location {
-    color: var(--light);
-    opacity: 0.8;
-}
-
-.event-details {
-    padding-right: 2rem;
+/* the logo stands in when there's no flyer, so on a phone it doesn't need the whole screen */
+@media (max-width: 40rem) {
+    .event-image[src$='SoCo_logo.png'] {
+        max-width: 9rem;
+    }
 }
 
 .event-countdown {
-    font-size: 1.8rem;
-    font-weight: 800;
+    margin-bottom: 0.75rem;
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
 }
 
 .event-title {
-    font-size: 1.5rem;
+    font-size: clamp(1.4rem, 2.6vw, 2.1rem);
 }
 
 .event-title a {
-    color: var(--light);
     text-decoration: none;
 }
 
 .event-title a:hover {
-    color: var(--primary);
     text-decoration: underline;
 }
 
-.page-intro {
-    max-width: 60ch;
-    margin: 0 auto 2rem;
-    text-align: center;
-    color: #bbb;
+.event-date {
+    margin-top: 0.6rem;
+    font-weight: 700;
 }
 
-.event-date {
-    font-weight: 600;
-    margin: 0.5rem 0 1rem;
+.event-place {
+    font-weight: 700;
+}
+
+.event-description {
+    max-width: 62ch;
+    margin-top: 0.75rem;
+    color: var(--soft);
 }
 
 .event-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem 1.5rem;
-    margin-top: 1rem;
+    gap: 0 1.5rem;
+    margin-top: 0.75rem;
+    font-weight: 700;
 }
 
-.event-links a,
-.no-events a {
-    color: var(--primary);
+.event-links a {
+    padding-block: 0.55rem;
+}
+
+@media (min-width: 40rem) {
+    .event-card {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr);
+    }
+}
+
+/* on the home page the next event gets the whole cyan block */
+.next-event .event-card {
+    padding-bottom: 0;
+}
+
+.next-event .event-title {
+    font-size: clamp(1.9rem, 5.5vw, 4.25rem);
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+}
+
+.next-event .event-countdown + .event-title {
+    font-size: clamp(1.6rem, 3.6vw, 2.75rem); /* the countdown is the big line */
+}
+
+.next-event .event-date,
+.next-event .event-place,
+.next-event .event-description {
+    color: inherit;
+}
+
+.next-event .event-date,
+.next-event .event-place {
+    font-size: clamp(1.1rem, 1.8vw, 1.4rem);
+}
+
+.page-intro {
+    max-width: 48ch;
+    margin-top: 1rem;
+    font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+    font-weight: 600;
 }
 
 .no-events {
-    text-align: center;
-    margin: 2rem 0;
-    color: #bbb;
+    max-width: 48ch;
+    margin-top: clamp(1.5rem, 4vw, 2.5rem);
 }
 
-.event-description {
-    color: var(--light);
-    opacity: 0.8;
+#past-events,
+#our-work {
+    margin-top: 1.5rem;
 }
 
-.event-description a {
-    color: var(--primary);
-    text-decoration: underline;
-}
-
-.event-description a:hover {
-    opacity: 0.9;
-}
-
-/*Right column*/
-.event-image {
-    width: 100%;
-    height: 220px;
-    object-fit: contain;
-    border-radius: 10px;
-    border: 2px solid rgba(64, 224, 208, 0.2);
-    background: rgba(10, 10, 10, 0.35);
-    padding: 0.5rem;
-}
-
-/*Responsive layout for smaller screens*/
-@media (max-width: 968px) {
-    .event-card {
-        grid-template-columns: 1fr;
-        padding: 1.5rem;
-        gap: 1rem;
-    }
-
-    .event-info {
-        text-align: left;
-    }
-
-    .event-type {
-        margin-bottom: 0;
-    }
-
-    .event-details {
-        padding-right: 0;
-    }
+#past-title {
+    margin-top: var(--section);
 }

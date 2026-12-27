@@ -1,148 +1,222 @@
-/* MAIN CONTAINER */
-.container,
-.team-container,
-.events-container,
-.news-container {
-    max-width: 1200px;
-    margin: 7rem auto 2rem;
-    padding: 0 2rem;
+/* PAGE WIDTH */
+.wrap {
+    width: 100%;
+    max-width: calc(var(--wide) + 2 * var(--edge));
+    margin-inline: auto;
+    padding-inline: var(--edge);
 }
 
-/* HERO CONTAINER */
+/* HOME PAGE */
 .hero {
-    text-align: center;
-    margin-bottom: 3rem;
-    position: relative;
+    padding-top: clamp(1.25rem, 3vw, 2.25rem);
 }
 
 .main-title {
-    font-size: 4.5rem;
-    font-weight: 800;
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    margin-bottom: 1rem;
-    position: relative;
+    font-size: clamp(1.4rem, 8.9vw, 8rem); /* "and Computing" just fits on one line */
+    line-height: 0.95;
+    letter-spacing: -0.025em;
+    text-transform: uppercase;
+}
+
+.hero-foot {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
 }
 
 .subtitle {
-    font-size: 1.3rem;
-    color: #888;
-    font-weight: 500;
-    max-width: 600px;
-    margin: 0 auto;
+    margin-block: clamp(1rem, 2vw, 1.5rem) clamp(1.5rem, 4vw, 3rem);
+    font-size: clamp(1.1rem, 2.2vw, 1.75rem);
+    font-weight: 700;
+    line-height: 1.3;
 }
 
-/* CONTENT GRID AND CARDS */
-.content-grid {
+/* the shapes from our flyers */
+.hero svg {
+    flex: none;
+    width: clamp(5.5rem, 18vw, 16rem);
+    margin-top: -8vw; /* rises beside the last word of the name */
+}
+
+@media (max-width: 22rem) {
+    .hero svg {
+        display: none; /* the tagline needs the room */
+    }
+}
+
+/* a row of our flyers, all the same height. --ratio is each one's width divided by its height, so none get cropped */
+.flyers {
+    display: flex;
+    gap: var(--flyer-gap);
+    max-width: calc(var(--wide) + 2 * var(--edge));
+    margin-inline: auto;
+    padding: var(--flyer-gap);
+    --flyer-gap: clamp(0.35rem, 0.8vw, 0.75rem);
+}
+
+.flyers + .flyers {
+    padding-top: 0;
+}
+
+.flyers a {
+    flex: var(--ratio) 1 0;
+    aspect-ratio: var(--ratio);
+}
+
+/* phones show two at a time, and the odd one out goes */
+@media (max-width: 40rem) {
+    .flyers {
+        flex-wrap: wrap;
+    }
+
+    .flyers a {
+        flex-basis: calc(var(--ratio) * 36vw);
+    }
+
+    .flyers a:nth-child(5) {
+        display: none;
+    }
+}
+
+.flyers img {
+    width: 100%;
+    height: 100%;
+}
+
+.flyers a:hover,
+.flyers a:focus-visible {
+    outline: 4px solid var(--white);
+    outline-offset: 0;
+}
+
+.next-event,
+.join,
+.more,
+.mission,
+.faq {
+    padding-block: var(--section);
+}
+
+.mission p {
+    max-width: 24ch;
+    font-size: clamp(1.75rem, 4.6vw, 4rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+.mission h2 {
+    margin-bottom: 1.25rem;
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    letter-spacing: 0;
+}
+
+.join .wrap {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-    gap: 2rem;
-    margin: 2rem 0;
-    perspective: 1000px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: var(--gap);
+    align-items: end;
+}
+
+.join h2 {
+    font-size: clamp(2.25rem, 7vw, 5.5rem);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+}
+
+.join p {
+    max-width: 34ch;
+    margin-bottom: 1.25rem;
+    font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.more .wrap {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: calc(var(--gap) * 1.5) var(--gap);
+}
+
+.more p {
+    max-width: 38ch;
+    margin: 0.75rem 0 1.25rem;
+    color: var(--soft);
 }
 
 /* QUESTIONS */
 .faq {
-    max-width: 70ch;
-    margin: 4rem auto 0;
+    padding-bottom: 0; /* the footer brings its own space */
+}
+
+.faq .wrap {
+    display: grid;
+    gap: var(--gap);
+}
+
+@media (min-width: 60rem) {
+    .faq .wrap {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    }
 }
 
 .faq details {
-    border-bottom: 1px solid rgba(64, 224, 208, 0.2);
+    border-top: 2px solid var(--line);
 }
 
 .faq summary {
-    padding: 1rem 0;
-    font-size: 1.1rem;
-    font-weight: 600;
-    cursor: pointer;
+    padding: 0.9rem 0;
+    font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+    font-weight: 700;
+    line-height: 1.3;
 }
 
-.faq summary:hover {
-    color: var(--primary);
+.faq summary:hover,
+.faq details[open] summary {
+    color: var(--cyan);
 }
 
 .faq details p {
+    max-width: 62ch;
     padding-bottom: 1.25rem;
-    color: #bbb;
-}
-
-.faq a {
-    color: var(--primary);
+    color: var(--soft);
 }
 
 /* FOOTER */
 .site-footer {
-    text-align: center;
-    margin-top: 4rem;
-    padding: 2.5rem 2rem;
-    background: rgba(10, 10, 10, 0.6);
-    border-top: 1px solid rgba(64, 224, 208, 0.2);
+    margin-top: var(--section);
+    padding-block: clamp(2rem, 5vw, 3.5rem);
 }
 
-.site-footer .cyan-title::after {
-    left: calc(50% - 25px);
+.site-footer .wrap {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: var(--gap);
 }
 
 .site-footer p {
-    color: #bbb;
+    max-width: 36ch;
+    margin-top: 0.75rem;
+    font-weight: 600;
 }
 
 .footer-links {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.5rem 1.5rem;
-    margin-top: 1rem;
+    align-content: start;
+    gap: 0 1.5rem;
 }
 
 .footer-links a {
-    color: var(--primary);
-    text-decoration: none;
-    font-weight: 600;
-    padding: 0.5rem;
-}
-
-.footer-links a:hover {
-    text-decoration: underline;
-}
-
-@media screen and (max-width: 768px) {
-
-    .container,
-    .team-container,
-    .events-container,
-    .news-container {
-        margin-top: 5rem;
-        padding: 0 1rem;
-    }
-
-    .content-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .main-title {
-        font-size: 3rem;
-    }
-}
-
-@media screen and (max-width: 375px) {
-    .main-title {
-        font-size: 2.5rem;
-    }
+    padding: 0.5rem 0;
+    font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+    font-weight: 800;
 }
 
 /* inside the club's Google Site, see js/main.js */
-.embedded {
-    color-scheme: dark; /* dark scrollbar */
-}
-
 .embedded .navbar,
 .embedded .site-footer {
     display: none;
-}
-
-.embedded main {
-    margin-top: 0;
 }

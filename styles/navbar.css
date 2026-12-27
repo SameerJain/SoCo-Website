@@ -1,112 +1,56 @@
 /* NAVIGATION */
+/* the links wrap onto a second line when they run out of room, so no screen size needs a menu button */
 .navbar {
-    background: rgba(10, 10, 10, 0.95);
-    backdrop-filter: blur(10px);
-    padding: 1rem 2rem;
-    position: fixed;
-    width: 100%;
-    top: 0;
-    z-index: 1000;
-    border-bottom: 1px solid rgba(64, 224, 208, 0.2);
-}
-
-.navbar-content {
-    max-width: 1200px;
-    margin: 0 auto;
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
     align-items: center;
+    justify-content: space-between;
+    gap: 0 2rem;
+    max-width: calc(var(--wide) + 2 * var(--edge));
+    margin: 0 auto;
+    padding: 0.75rem var(--edge);
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: 0.75rem;
+    font-weight: 700;
     text-decoration: none;
-    color: var(--light);
-    font-weight: 600;
 }
 
 .logo img {
-    height: 40px;
-    animation: pulse 4s infinite;
+    width: auto;
+    height: 4rem;
 }
 
 .nav-links {
     display: flex;
-    gap: 0.5rem;
+    flex-wrap: wrap;
+    column-gap: clamp(1rem, 2.5vw, 2rem);
 }
 
 .nav-links a {
-    color: var(--light);
+    padding: 0.6rem 0;
+    font-weight: 700;
     text-decoration: none;
-    padding: 0.5rem 1rem;
-    border-radius: 20px;
-    transition: all 0.3s ease;
-    font-weight: 500;
-    position: relative;
-    overflow: hidden;
 }
 
-.nav-links a::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(45deg, var(--primary), var(--secondary));
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    z-index: -1;
-}
-
-.nav-links a:hover::before {
-    opacity: 0.1;
+.nav-links a:hover {
+    text-decoration: underline;
 }
 
 .nav-links a[aria-current] {
-    color: var(--primary);
+    text-decoration: underline var(--pink) 4px;
 }
 
-.nav-toggle {
-    display: none;
-    background: none;
-    border: 0;
-    color: var(--light);
-    font-size: 1.5rem;
-    width: 44px;
-    height: 44px;
-    cursor: pointer;
-}
-
-/* phones and small tablets: the links drop down from the menu button */
-@media screen and (max-width: 860px) {
+/* short windows, like a phone on its side */
+@media (max-height: 30rem) {
     .navbar {
-        padding: 0.5rem 1rem;
+        padding-block: 0.25rem;
     }
 
-    .nav-toggle {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        flex-direction: column;
-        padding: 0.5rem 1rem 1rem;
-        background: rgb(10, 10, 10);
-        border-bottom: 1px solid rgba(64, 224, 208, 0.2);
-    }
-
-    .nav-toggle[aria-expanded="true"] + .nav-links {
-        display: flex;
-    }
-
-    .nav-links a {
-        padding: 0.75rem 1rem;
+    .logo img {
+        height: 2.75rem;
     }
 }

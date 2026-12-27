@@ -7,11 +7,8 @@
     <meta name="description" content="UB SoCo is a University at Buffalo club for every major that talks about how technology shapes society. See our next event and how to join.">
     <link rel="icon" type="image/x-icon" href="src/favicon.ico">
     <title>UB Society and Computing Club</title>
-    <!--for special icons-->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&amp;display=swap" rel="stylesheet">
     <link href="styles/reset.css" rel="stylesheet">
-    <link href="styles/animations.css" rel="stylesheet">
     <link href="styles/navbar.css" rel="stylesheet">
     <link href="styles/layout.css" rel="stylesheet">
     <link href="styles/components.css" rel="stylesheet">
@@ -19,104 +16,151 @@
 </head>
 
 <body>
-    <div class="background"></div>
-    <div class="floating-element float-1"></div>
-    <div class="floating-element float-2"></div>
 
     <!--the navbar and footer are copied into every page, so change all six-->
     <nav class="navbar">
-        <div class="navbar-content">
-            <a href="index.html" class="logo">
-                <img src="src/SoCo_logo.png" alt="SoCo home">
-                University at Buffalo
-            </a>
-            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
-                <i class="fas fa-bars"></i>
-            </button>
-            <div class="nav-links" id="nav-links">
-                <a href="index.html" aria-current="page">Home</a>
-                <a href="events.html">Events</a>
-                <a href="slides.html">Slides</a>
-                <a href="news.html">Tech News</a>
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdxAxMhamFvg362sXleSBD91aCVE0qPyPxgNI4Y5SPbtRxJkA/viewform?usp=sf_link">E-Board Interest Form</a>
-            </div>
+        <a href="index.html" class="logo">
+            <img src="src/SoCo_logo.png" width="512" height="493" alt="SoCo home">
+            University at Buffalo
+        </a>
+        <div class="nav-links">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="events.html">Events</a>
+            <a href="slides.html">Slides</a>
+            <a href="news.html">Tech News</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdxAxMhamFvg362sXleSBD91aCVE0qPyPxgNI4Y5SPbtRxJkA/viewform?usp=sf_link">E-Board Interest Form</a>
         </div>
     </nav>
 
-    <main class="container">
-        <div class="hero">
-            <h1 class="main-title">UB Society and Computing Club</h1>
-            <p class="subtitle">Understanding How Tech Shapes The World • Est. Fall 2021</p>
+    <main>
+        <div class="hero pink">
+            <div class="wrap">
+                <h1 class="main-title">UB Society<br>
+                    and Computing<br>
+                    Club</h1>
+                <div class="hero-foot">
+                    <p class="subtitle">Understanding How Tech Shapes The World • Est. Fall 2021</p>
+                    <!--the spikes, cloud and squiggle from our flyers-->
+                    <svg viewBox="0 0 400 330" aria-hidden="true">
+                        <path fill="none" stroke="var(--black)" stroke-width="26" stroke-linecap="round" d="M150 40c20 70 55 70 75 10s50-50 65 5 45 50 65-15"/>
+                        <path fill="var(--cyan)" d="M20 330l-20-66 52 38-8-92 40 74 22-124 24 122 48-70-14 88 56-34-24 64z"/>
+                        <path fill="var(--black)" d="M176 330c-6-44 22-70 56-66 4-44 52-64 84-36 34-22 84 0 84 42v60z"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!--each of these is one row of flyers. to swap one, change its line. ratio is the picture's width divided by its height-->
+        <div class="flyers">
+            <a href="event.html?day=2026-10-14" style="--ratio: 0.800"><img src="src/flyers/2026-10-14.webp" width="512" height="640" alt="Tech Hot Topics flyer"></a>
+            <a href="event.html?day=2026-03-12" style="--ratio: 1.669"><img src="src/flyers/2026-03-12.webp" width="746" height="447" alt="Resumes and Sundaes flyer"></a>
+            <a href="event.html?day=2025-04-30" style="--ratio: 1.000"><img src="src/flyers/2025-04-30.webp" width="640" height="640" alt="Jeopardy flyer"></a>
+            <a href="event.html?day=2025-04-18" style="--ratio: 1.000"><img src="src/flyers/2025-04-18.webp" width="640" height="640" alt="Movie night: The Imitation Game flyer"></a>
+            <a href="event.html?day=2024-09-06" style="--ratio: 1.009"><img src="src/flyers/2024-09-06.webp" width="331" height="328" alt="First meeting of the semester flyer"></a>
         </div>
 
         <!--drawn by js/events.js from the list in js/events-data.js-->
-        <section id="next-event">
-            <h2 class="section-title" id="next-event-title">Next Event</h2>
-            <noscript><p class="no-events">See our events on <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco">UBLinked</a>.</p></noscript>
+        <section class="next-event cyan">
+            <div class="wrap" id="next-event">
+                <h2 class="section-title" id="next-event-title">Next Event</h2>
+                <noscript><p class="no-events">See our events on <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco">UBLinked</a>.</p></noscript>
+            </div>
         </section>
 
-        <div class="content-grid">
-            <div class="card">
-                <h2 class="section-title">Our Mission</h2>
+        <section class="mission">
+            <div class="wrap">
+                <h2>Our Mission</h2>
                 <p>We aim to spread awareness of the societal impacts of computing through learning and
                     facilitating participation in relevant research and projects.</p>
             </div>
-            <div class="card">
-                <h2 class="section-title">Interested in Joining?</h2>
-                <p>Join our community of innovators, thinkers, and creators shaping the future of technology and
-                    society.</p>
-                <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco" class="button">UBLinked</a>
+        </section>
+
+        <section class="join pink">
+            <div class="wrap">
+                <h2>Interested in Joining?</h2>
+                <div>
+                    <p>Join our community of innovators, thinkers, and creators shaping the future of technology and
+                        society.</p>
+                    <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco" class="button">UBLinked</a>
+                </div>
             </div>
-            <div class="card">
-                <h2 class="cyan-title">Upcoming Events</h2>
-                <p>Discover our exciting lineup of workshops, discussions, and fun events.</p>
-                <a href="events.html" class="button">View Events</a>
+        </section>
+
+        <section class="more">
+            <div class="wrap">
+                <div>
+                    <h2 class="section-title">Upcoming Events</h2>
+                    <p>Discover our exciting lineup of workshops, discussions, and fun events.</p>
+                    <a href="events.html" class="button">View Events</a>
+                </div>
+                <div>
+                    <h2 class="section-title">Want More Information?</h2>
+                    <p>Learn about our initiatives, projects, and the impact we're making at UB.</p>
+                    <a href="https://engineering.buffalo.edu/computer-science-engineering/people/professional-and-student-organizations/society-and-computing-club.html" class="button">CSE Dept. Page</a>
+                </div>
             </div>
-            <div class="card">
-                <h2 class="cyan-title">Want More Information?</h2>
-                <p>Learn about our initiatives, projects, and the impact we're making at UB.</p>
-                <a href="https://engineering.buffalo.edu/computer-science-engineering/people/professional-and-student-organizations/society-and-computing-club.html" class="button">CSE Dept. Page</a>
-            </div>
+        </section>
+
+        <div class="flyers">
+            <a href="event.html?day=2024-09-30" style="--ratio: 0.988"><img src="src/flyers/2024-09-30.webp" width="327" height="331" alt="Tech Hot Topics flyer"></a>
+            <a href="event.html?day=2023-04-19" style="--ratio: 0.927"><img src="src/flyers/2023-04-19.webp" width="331" height="357" alt="Fireside chat with ACM flyer"></a>
+            <a href="event.html?day=2024-03-07" style="--ratio: 0.925"><img src="src/flyers/2024-03-07.webp" width="331" height="358" alt="Tech round table flyer"></a>
+            <a href="event.html?day=2023-11-03" style="--ratio: 1.082"><img src="src/flyers/2023-11-03.webp" width="330" height="305" alt="Coding with integrity flyer"></a>
+        </div>
+        <div class="flyers">
+            <a href="event.html?day=2024-10-25" style="--ratio: 1.000"><img src="src/flyers/2024-10-25.webp" width="326" height="326" alt="Movie night: The Matrix flyer"></a>
+            <a href="event.html?day=2023-09-13" style="--ratio: 0.994"><img src="src/flyers/2023-09-13.webp" width="328" height="330" alt="Pixels or Picasso? Discussing AI art flyer"></a>
+            <a href="event.html?day=2023-04-12" style="--ratio: 0.773"><img src="src/flyers/2023-04-12.webp" width="330" height="427" alt="CSE clubs student mixer flyer"></a>
+            <a href="event.html?day=2023-10-04" style="--ratio: 1.009"><img src="src/flyers/2023-10-04.webp" width="328" height="325" alt="Watch-along: Black Mirror, Nosedive flyer"></a>
+            <a href="event.html?day=2022-11-01" style="--ratio: 0.806"><img src="src/flyers/2022-11-01.webp" width="332" height="412" alt="How to be a better ally flyer"></a>
         </div>
 
         <section class="faq">
-            <h2 class="section-title">Common Questions</h2>
-            <details>
-                <summary>Do I need to know how to code?</summary>
-                <p>No. SoCo is for every major, and no tech background is needed. We like having people from outside computing, since they see things we miss.</p>
-            </details>
-            <details>
-                <summary>Who can join?</summary>
-                <p>Any undergraduate or graduate student at UB.</p>
-            </details>
-            <details>
-                <summary>How do I become a member?</summary>
-                <p><a href="https://buffalo.campuslabs.com/engage/organization/ubsoco">Join us on UBLinked</a> to get on our list, then come to one meeting or event.</p>
-            </details>
-            <details>
-                <summary>What happens at a meeting?</summary>
-                <p>Usually a few short facts about something new in tech, then an open discussion. You can look through <a href="slides.html">our slides and write-ups</a>. We also have movie nights, guest speakers, and an end of semester Jeopardy.</p>
-            </details>
-            <details>
-                <summary>Can I suggest a topic or a speaker?</summary>
-                <p>Please do. Tell us at a meeting, on <a href="https://discord.gg/kH6CWuK8bK">Discord</a>, or by <a href="mailto:ubsocietyandcomputing@gmail.com">email</a>.</p>
-            </details>
-            <details>
-                <summary>How do I join the e-board?</summary>
-                <p>Fill out the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdxAxMhamFvg362sXleSBD91aCVE0qPyPxgNI4Y5SPbtRxJkA/viewform?usp=sf_link">E-Board Interest Form</a>, or talk to an officer after a meeting.</p>
-            </details>
+            <div class="wrap">
+                <h2 class="section-title">Common Questions</h2>
+                <div>
+                    <details>
+                        <summary>Do I need to know how to code?</summary>
+                        <p>No. SoCo is for every major, and no tech background is needed. We like having people from outside computing, since they see things we miss.</p>
+                    </details>
+                    <details>
+                        <summary>Who can join?</summary>
+                        <p>Any undergraduate or graduate student at UB.</p>
+                    </details>
+                    <details>
+                        <summary>How do I become a member?</summary>
+                        <p><a href="https://buffalo.campuslabs.com/engage/organization/ubsoco">Join us on UBLinked</a> to get on our list, then come to one meeting or event.</p>
+                    </details>
+                    <details>
+                        <summary>What happens at a meeting?</summary>
+                        <p>Usually a few short facts about something new in tech, then an open discussion. You can look through <a href="slides.html">our slides and write-ups</a>. We also have movie nights, guest speakers, and an end of semester Jeopardy.</p>
+                    </details>
+                    <details>
+                        <summary>Can I suggest a topic or a speaker?</summary>
+                        <p>Please do. Tell us at a meeting, on <a href="https://discord.gg/kH6CWuK8bK">Discord</a>, or by <a href="mailto:ubsocietyandcomputing@gmail.com">email</a>.</p>
+                    </details>
+                    <details>
+                        <summary>How do I join the e-board?</summary>
+                        <p>Fill out the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdxAxMhamFvg362sXleSBD91aCVE0qPyPxgNI4Y5SPbtRxJkA/viewform?usp=sf_link">E-Board Interest Form</a>, or talk to an officer after a meeting.</p>
+                    </details>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <h2 class="cyan-title">Where to Find Us</h2>
-        <p>Most events are in Baldy or Davis Hall on North Campus. Each event lists its room.</p>
-        <div class="footer-links">
-            <a href="https://www.instagram.com/ub.soco/"><i class="fab fa-instagram"></i> Instagram</a>
-            <a href="https://discord.gg/kH6CWuK8bK"><i class="fab fa-discord"></i> Discord</a>
-            <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco"><i class="fas fa-users"></i> UBLinked</a>
-            <a href="mailto:ubsocietyandcomputing@gmail.com"><i class="fas fa-envelope"></i> Email us</a>
-            <a href="https://github.com/SameerJain/soco-website"><i class="fab fa-github"></i> Website code</a>
+    <footer class="site-footer cyan">
+        <div class="wrap">
+            <div>
+                <h2 class="section-title">Where to Find Us</h2>
+                <p>Most events are in Baldy or Davis Hall on North Campus. Each event lists its room.</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/ub.soco/">Instagram</a>
+                <a href="https://discord.gg/kH6CWuK8bK">Discord</a>
+                <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco">UBLinked</a>
+                <a href="mailto:ubsocietyandcomputing@gmail.com">Email us</a>
+                <a href="https://github.com/SameerJain/soco-website">Website code</a>
+            </div>
         </div>
     </footer>
 

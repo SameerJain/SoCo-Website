@@ -28,7 +28,6 @@ A modern informational website for the University at Buffalo Society and Computi
 ├── write-ups/              # Our articles, named by event date
 ├── styles/                 # CSS files organized by component
 │   ├── reset.css           # CSS reset and variables
-│   ├── animations.css      # Animation keyframes
 │   ├── navbar.css          # Navigation styling
 │   ├── layout.css          # Layout structure
 │   ├── components.css      # Reusable UI components
@@ -40,13 +39,14 @@ A modern informational website for the University at Buffalo Society and Computi
 │   ├── SoCo_logo.png       # Club logo
 │   ├── favicon.ico         # Site favicon
 │   ├── events_src/         # Event images
+│   ├── flyers/             # Smaller copies of the flyers shown on the home page
 │   └── news_src/           # News article thumbnails
 └── js/
     ├── events-data.js      # Every event, newest first
     ├── events.js           # Draws the events, the next event and the countdown
     ├── event.js            # Draws one event's page
     ├── news.js             # Draws our stories and the ones SoCo Bot posted in Discord
-    └── main.js             # Card glow, the phone menu, and how pages look inside the Google Site
+    └── main.js             # How pages look inside the Google Site
 ```
 
 ## Updating the site
@@ -56,16 +56,17 @@ A modern informational website for the University at Buffalo Society and Computi
 - **Write-ups:** save the article as `write-ups/<event date>.html` and add `article: "Its title"` to the event. It's only the article's own HTML, so copy an old one.
 - **News:** stories that [SoCo Bot](https://github.com/SameerJain/soco-bot) posts in Discord show up by themselves. To add one of our own, copy a block in `news.json`. The bot posts it in Discord too if it's from the last 30 days. `summary` is the text shown under the headline.
 - **Google Site:** it shows `events.html`, `slides.html` and `news-feed.html` from this site, so it updates by itself. Don't rename or delete those files.
+- **Flyers on the home page:** each `<div class="flyers">` in `index.html` is one row. To swap a flyer, save it in `src/flyers/`, change its line, and set `--ratio` to its width divided by its height.
+- **Look:** it comes from our flyers: black, the pink and cyan at the top of `styles/reset.css`, heavy Archivo type, and flat blocks with no rounded corners, gradients or glow. On pink or cyan, text is black.
 - **Menu and footer:** they are copied into all six pages, so change each one.
 - **Trying it on your computer:** opening a file by double-clicking won't load the news or write-ups. Run `python -m http.server` in this folder and go to http://localhost:8000.
 
 ## CSS Structure
 
-- **reset.css**: CSS reset, variables, base styles
-- **animations.css**: Animation keyframes for various elements
+- **reset.css**: CSS reset, base styles, and the variables for the colors, font and spacing
 - **navbar.css**: Navigation bar styling and responsive adjustments
 - **layout.css**: Main layout containers and structure
-- **components.css**: Reusable UI components like cards, buttons, and titles
+- **components.css**: Page headings, buttons, and the pink and cyan blocks
 - **Page-specific CSS**: Separate files for specialized page layouts
 
 ## Technologies Used
@@ -74,8 +75,6 @@ A modern informational website for the University at Buffalo Society and Computi
 - **CSS3**: Modern CSS features including:
   - CSS Grid & Flexbox
   - Custom properties (variables)
-  - CSS animations
-  - Backdrop filters
   - Media queries
 - **JavaScript**: For interactive elements
 - **Font Awesome**: For icons

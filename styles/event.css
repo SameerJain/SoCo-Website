@@ -1,15 +1,18 @@
-.back-link::before {
-    content: '\2190  ';
+.back-link {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    padding-block: 0.5rem;
+    font-weight: 700;
 }
 
-#event-page a {
-    color: var(--primary);
+#event-page .event-image {
+    max-height: 36rem;
 }
 
 #write-up,
 #slides {
-    margin-top: 4rem;
-    scroll-margin-top: 6rem; /* clears the menu */
+    margin-top: var(--section);
+    scroll-margin-top: 1.5rem;
 }
 
 /* so a link straight to the slides can scroll all the way before they're in */
@@ -17,22 +20,42 @@
     min-height: 100vh;
 }
 
-#write-up {
-    max-width: 70ch;
-    margin-inline: auto;
+#write-up > * {
+    max-width: 66ch;
+}
+
+#write-up > h2 {
+    margin-bottom: 1rem;
+}
+
+/* with room for it, the title sits beside the article */
+@media (min-width: 60rem) {
+    #write-up {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+        column-gap: var(--gap);
+    }
+
+    #write-up > * {
+        grid-column: 2;
+    }
+
+    #write-up > h2 {
+        grid-area: 1 / 1 / span 4;
+    }
 }
 
 #write-up h3 {
-    font-size: 1.25rem;
     margin: 2.25rem 0 0.5rem;
+    font-size: 1.4rem;
 }
 
-#write-up p {
+#write-up p,
+#write-up ul {
     margin-bottom: 1rem;
 }
 
 #write-up ul {
-    margin-bottom: 1rem;
     padding-left: 1.25rem;
 }
 
@@ -41,32 +64,30 @@
 }
 
 #write-up .note {
-    color: #bbb;
+    color: var(--soft);
 }
 
 /* the Jeopardy clues */
 #write-up details {
     padding: 0.75rem 0;
-    border-bottom: 1px solid rgba(64, 224, 208, 0.2);
-    color: var(--primary);
+    border-bottom: 2px solid var(--line);
+    color: var(--cyan);
 }
 
 #write-up summary {
-    color: var(--light);
-    cursor: pointer;
+    color: var(--white);
 }
 
 .slide-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+    gap: clamp(0.5rem, 1vw, 1rem);
     margin-top: 1rem;
 }
 
 .slide-list a {
     display: block;
-    background: #000;
-    border: 1px solid rgba(64, 224, 208, 0.2);
+    background: var(--line); /* shows where a slide goes while it loads */
 }
 
 .slide-list canvas {
