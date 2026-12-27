@@ -1,0 +1,71 @@
+.back-link::before {
+    content: '\2190  ';
+}
+
+#event-page a {
+    color: var(--primary);
+}
+
+#write-up,
+#slides {
+    margin-top: 4rem;
+    scroll-margin-top: 6rem; /* clears the menu */
+}
+
+#write-up {
+    max-width: 70ch;
+    margin-inline: auto;
+}
+
+#write-up h3 {
+    font-size: 1.25rem;
+    margin: 2.25rem 0 0.5rem;
+}
+
+#write-up p {
+    margin-bottom: 1rem;
+}
+
+#write-up ul {
+    margin-bottom: 1rem;
+    padding-left: 1.25rem;
+}
+
+#write-up li {
+    margin-bottom: 0.4rem;
+}
+
+#write-up .note {
+    color: #bbb;
+}
+
+/* the Jeopardy clues */
+#write-up details {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(64, 224, 208, 0.2);
+    color: var(--primary);
+}
+
+#write-up summary {
+    color: var(--light);
+    cursor: pointer;
+}
+
+.slide-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.slide-list a {
+    display: block;
+    background: #000;
+    border: 1px solid rgba(64, 224, 208, 0.2);
+}
+
+.slide-list canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}

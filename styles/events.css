@@ -66,7 +66,23 @@
 
 .event-title {
     font-size: 1.5rem;
+}
+
+.event-title a {
     color: var(--light);
+    text-decoration: none;
+}
+
+.event-title a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+.page-intro {
+    max-width: 60ch;
+    margin: 0 auto 2rem;
+    text-align: center;
+    color: #bbb;
 }
 
 .event-date {

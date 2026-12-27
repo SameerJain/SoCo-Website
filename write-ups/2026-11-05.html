@@ -1,0 +1,36 @@
+<p>This meeting asked what changes when software gets easier to take apart. We looked at a security scare, a tool that helps AI read finished programs, the people who mod old games, and a study on what AI does to studying.</p>
+
+<h3>Old code, new bugs</h3>
+<p>PHP is a programming language that runs on web servers. On October 21, 2026, its maintainers released fixes for two critical flaws, CVE-2026-109618 and CVE-2026-109619. Both could let a stranger run code on a server without logging in. The security company Calif found a critical flaw with the help of an OpenAI model, and Wiz found and reported both on its own. PHP's maintainers led the fixes.</p>
+<p>Finding a bug is only the first job. Someone has to confirm it, write a fix that doesn't break anything, and get that fix onto servers before attackers read the details. Volunteers do a lot of that work.</p>
+
+<h3>Reading a program without its source</h3>
+<p>Reverse engineering means working backward from a finished program to see how it behaves. Ghidra is a free tool that turns machine code into something close to readable code. GhidraMCP connects it to an AI model, which can then inspect functions and suggest names for them.</p>
+<p>Readable doesn't mean right. A September 2026 preprint found that code rebuilt with AI can compile and pass every test it came with, and still act differently from the original on other inputs. The way to check is to compare it with the original program.</p>
+
+<h3>What this means for mods</h3>
+<p>Zelda 64: Recompiled turns <i>Majora's Mask</i> into a native PC game with mods, texture packs, and modern controls. Players need their own copy of the game. It uses recompilation, which translates the game's instructions ahead of time and is a different technology from generative AI. The team bans generative AI from the project altogether.</p>
+<p>A fan port that starts up can still have broken saves. AI may make a port quicker to begin, but somebody still has to maintain it.</p>
+
+<h3>AI and learning</h3>
+<p>In a set of experiments with 1,222 people, AI helped with short tasks like math while it was there. Once it was taken away, people did worse than those who never had it and gave up more often. The tasks were short, so the study doesn't show that anyone permanently got worse at thinking.</p>
+
+<h3>Questions we asked</h3>
+<ul>
+    <li>Who should hear about a critical bug before the public does?</li>
+    <li>Who should pay for fixing software that everyone shares?</li>
+    <li>What would make you trust an AI's explanation of a program?</li>
+    <li>Should a modding project be able to refuse code written by AI?</li>
+    <li>Should a study assistant ever refuse to give you the answer?</li>
+</ul>
+
+<h3>Read more</h3>
+<ul>
+    <li><a href="https://www.php.net/archive/2026.php">PHP's security announcements</a></li>
+    <li><a href="https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/">OpenAI on how the PHP fixes were coordinated</a></li>
+    <li><a href="https://github.com/LaurieWired/GhidraMCP">GhidraMCP</a></li>
+    <li><a href="https://arxiv.org/abs/2609.05370">When LLM Decompilers Recompile More and Preserve Less</a></li>
+    <li><a href="https://github.com/Zelda64Recomp/Zelda64Recomp">Zelda 64: Recompiled</a></li>
+    <li><a href="https://arxiv.org/abs/2604.04721">The study on AI and persistence</a></li>
+    <li><a href="https://news.berkeley.edu/2026/10/09/using-ai-for-just-10-minutes-erodes-your-ability-to-persist-at-hard-things/">Berkeley News on the same study</a></li>
+</ul>

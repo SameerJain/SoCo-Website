@@ -4,24 +4,30 @@
 //   type    GBM, DISCUSSION, CHILL or SPEAKER
 //   image   a file in src/events_src, or a link to the flyer
 //   link    the number at the end of the event's UBLinked address, or leave it out
+//   article the title of our write-up, saved as write-ups/<date>.html, or leave it out
+//   slides  true if there's a PDF of the slides, saved as slides/<date>.pdf, or leave it out
 const EVENTS = [
     {
         start: "2026-11-05T17:30",
         type: "DISCUSSION",
-        title: "AI in 2026: PHP Bugs, Reverse Engineering and Game Mods",
+        title: "Analysis of AI Use in 2026",
         place: "Baldy 112",
-        text: "Four stories and an open discussion: the PHP security flaws that AI helped find, what AI changes about reverse engineering, who looks after game mods, and whether AI help makes it harder to stick with hard problems.",
+        text: "An analysis night and open discussion on the latest in artificial intelligence: the big news stories, real cases, and what AI is changing in everyday life. Topics included AI in education, personal data, and one long-dormant PHP bug.",
         image: "src/SoCo_logo.png",
         link: 12929647,
+        article: "PHP bugs, game mods, and what AI does to studying",
+        slides: true,
     },
     {
         start: "2026-10-14T18:00",
         type: "DISCUSSION",
         title: "Tech Hot Topics",
         place: "Baldy 109",
-        text: "Three stories, then an open discussion: AI agents that act on your accounts, AI that finds security bugs, and AI in the 2026 midterms. All majors welcome, no tech background needed.",
+        text: "A discussion of new technology and its past, present, and future effects on our lives. Topics included AI in search engines and consumer products, AI agents that act on your accounts, and AI in the 2026 midterms. All majors welcome, no tech background needed.",
         image: "src/events_src/2026/Tech-Hot-Topics.jpg",
         link: 12873182,
+        article: "AI agents, faster bug-finding, and the 2026 midterms",
+        slides: true,
     },
     {
         start: "2026-04-21T18:00",
@@ -49,6 +55,8 @@ const EVENTS = [
         text: "An intro to the club, then a short Tech Hot Topics on the TikTok deal, the memory chip shortage, and data sharing that is on by default.",
         image: "https://se-images.campuslabs.com/clink/images/309e4f82-4bd9-4370-a98f-0bac829cde8c454566f9-52b8-4440-84d7-ae9deac37bed.png?preset=med-w",
         link: 12135584,
+        article: "TikTok's new owners, pricey memory, and default data sharing",
+        slides: true,
     },
     {
         start: "2025-11-19T18:00",
@@ -62,11 +70,13 @@ const EVENTS = [
     {
         start: "2025-10-15T18:30",
         type: "CHILL",
-        title: "SoCo Mixer",
+        title: "SoCo Mixer Night",
         place: "Baldy 113",
         text: "A social night with dinner, and a discussion of AI and privacy: who owns your data, and what tools like Sora mean for artists.",
         image: "https://se-images.campuslabs.com/clink/images/e723307a-39c8-4218-b7d8-1ce1f9b10f596c996a08-eb26-4566-88d5-b2541dc79a60.png?preset=med-w",
         link: 11732419,
+        article: "AI or privacy?",
+        slides: true,
     },
     {
         start: "2025-09-09T18:30",
@@ -76,15 +86,35 @@ const EVENTS = [
         text: "An intro to the club and our plans for the semester, then a discussion of age verification laws and online privacy.",
         image: "src/SoCo_logo.png",
         link: 11425506,
+        article: "Showing ID online, and whether privacy is gone",
+        slides: true,
     },
     {
         start: "2025-08-24T17:00",
         type: "DISCUSSION",
         title: "Change My Mind",
-        place: "Student Union Patio",
+        place: "Student Union Patio (left side)",
         text: "An open mic discussion inspired by the meme. People brought their hottest takes on tech and society, and tried to change each other's minds.",
         image: "https://se-images.campuslabs.com/clink/images/ef3d7b29-b00e-4a98-abe8-4efd2c1087f5efc28b98-8159-4bd5-b2d4-e81c2ab1895b.png?preset=med-w",
         link: 11445185,
+    },
+    {
+        start: "2025-08-23T16:30",
+        type: "CHILL",
+        title: "SoCo at Campus Fest",
+        place: "Jarvis Lot",
+        text: "We had a table at Campus Fest 2025, UB's fair for clubs at the start of the year.",
+        image: "src/SoCo_logo.png",
+        link: 11409847,
+    },
+    {
+        start: "2025-08-22T13:00",
+        type: "CHILL",
+        title: "SEAS Party in the Plaza",
+        place: "Davis Hall Atrium and Grace Plaza",
+        text: "A welcome party for new SEAS freshmen and transfer students, with ice cream, music, and more than 50 SEAS clubs. SoCo was one of the co-hosts.",
+        image: "https://se-images.campuslabs.com/clink/images/5ba803c2-4a23-4c4c-9b03-d07b9f010807ed9e3135-2da0-416a-9c49-f5bd1a0141d9.png?preset=med-w",
+        link: 11360160,
     },
     {
         start: "2025-04-30T16:30",
@@ -119,6 +149,8 @@ const EVENTS = [
         text: "We discussed recent tech news, including TikTok's ban (and unban?), Starlink, and DeepSeek. Food was served.",
         image: "src/events_src/3-05-25.png",
         link: 11091501,
+        article: "TikTok, Starlink, DeepSeek, and Tesla",
+        slides: true,
     },
     {
         start: "2025-02-14T18:00",
@@ -136,6 +168,7 @@ const EVENTS = [
         text: "Stop by for a (re)introduction to SoCo, to hear about our plans for the semester, and chat about relevant topics over pizza! We hope to see you there.",
         image: "src/SoCo_logo.png",
         link: 10908316,
+        slides: true,
     },
     {
         start: "2024-12-04T18:30",
@@ -170,6 +203,8 @@ const EVENTS = [
         text: "Join us as we discuss innovations in technology along with their past, present, and/or future effects on our lives. Topics included AI integration into search engines and consumer software. Food was served.",
         image: "src/events_src/2024/Tech-Hot-Topics.png",
         link: 10451771,
+        article: "AI in everything, public bots, and health trackers",
+        slides: true,
     },
     {
         start: "2024-09-06T18:00",
@@ -179,6 +214,16 @@ const EVENTS = [
         text: "Intro to the club and our plans for the semester, with time for general conversation. We hope you came with topics to discuss!",
         image: "src/events_src/2024/First-Meeting-of-the-Semester.png",
         link: 10317550,
+        slides: true,
+    },
+    {
+        start: "2024-08-24T17:00",
+        type: "CHILL",
+        title: "SoCo at Campus Fest",
+        place: "Furnas Parking Lot",
+        text: "We had a table at Campus Fest for Fall 2024.",
+        image: "src/SoCo_logo.png",
+        link: 10295794,
     },
     {
         start: "2024-05-02T18:00",
@@ -213,6 +258,8 @@ const EVENTS = [
         text: "Tech Round Table discussing innovations in technology and their past, present, or future effects. Topics: Apple Vision Pro, OpenAI's Sora, Neuralink, and more. Food was served.",
         image: "src/events_src/2024/GBM-Tech-Round-Table.png",
         link: 9971170,
+        article: "Apple Vision Pro, Sora, and Neuralink",
+        slides: true,
     },
     {
         start: "2024-02-08T18:00",
@@ -222,6 +269,7 @@ const EVENTS = [
         text: "Spend time with people interested in Society and Computing, learn about our plans for the semester, and enjoy free pizza!",
         image: "src/events_src/2024/Soco-Social-First-Event-of-the-Semester.png",
         link: 9822019,
+        slides: true,
     },
     {
         start: "2023-12-11T17:00",
@@ -231,6 +279,8 @@ const EVENTS = [
         text: "Bring a friend, eat some food, and win prizes in a SoCo and Buffalo themed game of Jeopardy!",
         image: "src/events_src/2023/Last-Day-of-Classes-Jeopardy.png",
         link: 9644656,
+        article: "Play our fall 2023 Jeopardy",
+        slides: true,
     },
     {
         start: "2023-11-03T16:00",
@@ -258,6 +308,24 @@ const EVENTS = [
         text: "AI art programs like Midjourney and DALL-E have exploded in popularity. Introduction to such tools and discussion about their role in our society.",
         image: "src/events_src/2023/Pixels-or-Picasso-Discussing-AI-art.png",
         link: 9309894,
+    },
+    {
+        start: "2023-08-26T17:00",
+        type: "CHILL",
+        title: "SoCo at Campus Fest",
+        place: "Furnas Parking Lot",
+        text: "We had a table at Campus Fest to introduce the club and talk about data privacy, biased algorithms, and what social media does to politics and mental health.",
+        image: "src/SoCo_logo.png",
+        link: 9196059,
+    },
+    {
+        start: "2023-05-03T19:30",
+        type: "GBM",
+        title: "General Body Meeting",
+        place: "338A Davis Hall",
+        text: "A general body meeting near the end of the semester. The details went out on our Instagram.",
+        image: "src/SoCo_logo.png",
+        link: 9019038,
     },
     {
         start: "2023-04-19T18:30",
@@ -310,6 +378,8 @@ const EVENTS = [
         place: "101 Davis Hall",
         text: "DivTech and Society & Computing hosted a collaborative event. Make a friend, learn something new!",
         image: "src/events_src/2022/How-to-be-a-Better-Ally.png",
+        article: "How to be an ally, and why it matters",
+        slides: true,
     },
     {
         start: "2022-10-03T17:00",
@@ -328,6 +398,17 @@ const EVENTS = [
         text: "Meet for a game of Jeopardy to win UB swag! Dinner and good vibes provided.",
         image: "src/events_src/2022/General-Body-Meeting.png",
         link: 8340481,
+        article: "A guest from Tech Buffalo, and a game of Jeopardy",
+        slides: true,
+    },
+    {
+        start: "2022-08-27T17:00",
+        type: "CHILL",
+        title: "SoCo at Campus Fest",
+        place: "Furnas Parking Lot",
+        text: "We had a table at Campus Fest to introduce the club and talk about data privacy, biased algorithms, and what social media does to politics and mental health.",
+        image: "https://se-images.campuslabs.com/clink/images/3e0c358e-ccf1-4cb8-9aec-2269d2872c196bf230c4-7024-46c9-b278-45c23c0a1eee.png?preset=med-w",
+        link: 8196919,
     },
     {
         start: "2022-05-04T18:30",
@@ -352,6 +433,8 @@ const EVENTS = [
         place: "338A Davis Hall",
         text: "How do algorithms relate to politics? Healthcare? Homeownership? The environment? Club members shared how algorithms affect their fields & interests. Be ready to learn, listen, & discuss.",
         image: "src/events_src/2022/Fireside-Chat.png",
+        article: "Speech recognition, crypto, Ukraine, and redlining",
+        slides: true,
     },
     {
         start: "2022-02-16T18:30",
@@ -360,6 +443,8 @@ const EVENTS = [
         place: "338A Davis Hall",
         text: "Plans for the semester, including a brand new research component to the club!",
         image: "src/events_src/2022/General-Body-MeetingFeb16.png",
+        article: "Play our spring 2022 Jeopardy",
+        slides: true,
     },
     {
         start: "2021-11-03T18:30",
@@ -408,6 +493,8 @@ const EVENTS = [
         place: "338A Davis Hall",
         text: "Get to know our club and members. Debut on-campus, in-person meeting!",
         image: "src/events_src/2021/General-Body-Meeting.png",
+        article: "What we planned for our first fall on campus",
+        slides: true,
     },
     {
         start: "2021-04-30T10:30",
@@ -416,6 +503,8 @@ const EVENTS = [
         place: "Online",
         text: "Employing computational methods to support marginalized communities. Problems from foreclosure crisis to algorithmic decision-making in child welfare.",
         image: "src/events_src/2021/Algorithmic-Bias.png",
+        article: "Dr. Rodriguez's research on algorithmic bias",
+        slides: true,
     },
     {
         start: "2021-04-29T17:00",
@@ -424,6 +513,8 @@ const EVENTS = [
         place: "Online",
         text: "What does it mean for media's effects to be good or bad? Logic from evolutionary psychology. Studies on children's sharing, terrorism, political violence. Plans for study on news about terrorist attacks and support for authoritarian regimes.",
         image: "src/events_src/2021/Effects-of-Mass-Media.jpg",
+        article: "Can media be good and bad at once?",
+        slides: true,
     },
     {
         start: "2021-04-25T16:00",
@@ -456,6 +547,7 @@ const EVENTS = [
         place: "Online",
         text: "Dr. Joseph is in CSE at UB, Computing for Social Good group. Research on dynamics of stereotypes and prejudice, sociocultural structure and behavior.",
         image: "src/events_src/2021/Computation-&-Bias.png",
+        article: "Bias in computing, with Dr. Joseph",
     },
     {
         start: "2021-03-26T19:30",
@@ -464,6 +556,8 @@ const EVENTS = [
         place: "Online",
         text: "Part of Engineers Week. Discussion on the documentary Coded Bias. Viewing link provided prior to discussion.",
         image: "src/events_src/2021/coding-bias-discussion.jpg",
+        article: "Questions about Coded Bias, and what to read next",
+        slides: true,
     },
     {
         start: "2021-03-13T14:00",
@@ -472,6 +566,8 @@ const EVENTS = [
         place: "Online",
         text: "SUNY Distinguished Professor of Philosophy, Director of National Center for Ontological Research. Joint appointments in Biomedical Informatics and CSE at UB.",
         image: "src/events_src/2021/AI-and-its-limits.jpg",
+        article: "Can AI ever be ethical?",
+        slides: true,
     },
     {
         start: "2021-02-26T19:00",
@@ -480,6 +576,8 @@ const EVENTS = [
         place: "Online",
         text: "Questions and insights to drive the conversation. Breakout rooms for everyone to contribute.",
         image: "src/events_src/2021/Social-Dilemma-Discussion.jpg",
+        article: "How would you fix social media?",
+        slides: true,
     },
     {
         start: "2021-02-13T14:00",
@@ -488,6 +586,7 @@ const EVENTS = [
         place: "Online",
         text: "Game Night, introductions, and upcoming events.",
         image: "src/events_src/2021/Games!.png",
+        slides: true,
     },
     {
         start: "2021-01-09T13:00",
@@ -496,5 +595,7 @@ const EVENTS = [
         place: "Online",
         text: "Come see what SoCo is all about!",
         image: "src/events_src/2021/General-Body-MeetingSpr21.jpg",
+        article: "How SoCo started",
+        slides: true,
     },
 ];

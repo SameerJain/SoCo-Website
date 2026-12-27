@@ -132,3 +132,17 @@
         font-size: 2.5rem;
     }
 }
+
+/* inside the club's Google Site, see js/main.js */
+.embedded {
+    color-scheme: dark; /* dark scrollbar */
+}
+
+.embedded .navbar,
+.embedded .site-footer {
+    display: none;
+}
+
+.embedded main {
+    margin-top: 0;
+}

@@ -18,9 +18,14 @@ A modern informational website for the University at Buffalo Society and Computi
 ```
 ├── index.html              # Homepage
 ├── events.html             # Events listing page
+├── event.html              # One event's page: details, write-up and slides
+├── slides.html             # Every event with slides or a write-up
 ├── team.html               # Team members page
 ├── news.html               # Tech news page
-├── news-feed.html          # Only the bot's stories, shown inside the club's Google Site
+├── news-feed.html          # The same stories with no menu, shown inside the club's Google Site
+├── news.json               # The stories we picked ourselves
+├── slides/                 # PDF copies of our slides, named by event date
+├── write-ups/              # Our articles, named by event date
 ├── styles/                 # CSS files organized by component
 │   ├── reset.css           # CSS reset and variables
 │   ├── animations.css      # Animation keyframes
@@ -28,6 +33,7 @@ A modern informational website for the University at Buffalo Society and Computi
 │   ├── layout.css          # Layout structure
 │   ├── components.css      # Reusable UI components
 │   ├── events.css          # Events page specific styles
+│   ├── event.css           # One event's page: the write-up and slides
 │   ├── team.css            # Team page specific styles
 │   └── news.css            # News page specific styles
 ├── src/                    # Assets
@@ -38,16 +44,20 @@ A modern informational website for the University at Buffalo Society and Computi
 └── js/
     ├── events-data.js      # Every event, newest first
     ├── events.js           # Draws the events, the next event and the countdown
-    ├── news.js             # Adds the stories SoCo Bot posted in Discord
-    └── main.js             # Card glow and the phone menu
+    ├── event.js            # Draws one event's page
+    ├── news.js             # Draws our stories and the ones SoCo Bot posted in Discord
+    └── main.js             # Card glow, the phone menu, and how pages look inside the Google Site
 ```
 
 ## Updating the site
 
 - **Events:** add a block to the top of `js/events-data.js`. The home page, the countdown and the semester lists update from the date.
-- **News:** stories that [SoCo Bot](https://github.com/SameerJain/soco-bot) posts in Discord show up by themselves. To add one of our own, copy a block in `news.html`.
-- **Google Site:** its news page shows `news-feed.html` from this site, so the bot's stories show up there too. Don't rename or delete that file.
-- **Menu and footer:** they are copied into all four pages, so change each one.
+- **Slides:** save a PDF as `slides/<event date>.pdf`, like `slides/2026-11-05.pdf`, and add `slides: true` to the event. Use a PDF and not a Google Slides link, so nobody can edit it. Take out sign-up and attendance codes first.
+- **Write-ups:** save the article as `write-ups/<event date>.html` and add `article: "Its title"` to the event. It's only the article's own HTML, so copy an old one.
+- **News:** stories that [SoCo Bot](https://github.com/SameerJain/soco-bot) posts in Discord show up by themselves. To add one of our own, copy a block in `news.json`. The bot posts it in Discord too if it's from the last 30 days.
+- **Google Site:** it shows `events.html`, `slides.html` and `news-feed.html` from this site, so it updates by itself. Don't rename or delete those files.
+- **Menu and footer:** they are copied into all six pages, so change each one.
+- **Trying it on your computer:** opening a file by double-clicking won't load the news or write-ups. Run `python -m http.server` in this folder and go to http://localhost:8000.
 
 ## CSS Structure
 

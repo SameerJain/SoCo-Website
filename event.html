@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An event from the UB Society and Computing Club, with our write-up and slides.">
+    <link rel="icon" type="image/x-icon" href="src/favicon.ico">
+    <title>Event - UB Society and Computing Club</title>
+    <!--for special icons-->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&display=swap" rel="stylesheet">
+    <link href="styles/reset.css" rel="stylesheet">
+    <link href="styles/animations.css" rel="stylesheet">
+    <link href="styles/navbar.css" rel="stylesheet">
+    <link href="styles/layout.css" rel="stylesheet">
+    <link href="styles/components.css" rel="stylesheet">
+    <link href="styles/events.css" rel="stylesheet">
+    <link href="styles/event.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background"></div>
+    <div class="floating-element float-1"></div>
+    <div class="floating-element float-2"></div>
+
+    <!--the navbar and footer are copied into every page, so change all six-->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <img src="src/SoCo_logo.png" alt="SoCo home">
+                University at Buffalo
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="slides.html">Slides</a>
+                <a href="news.html">Tech News</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdxAxMhamFvg362sXleSBD91aCVE0qPyPxgNI4Y5SPbtRxJkA/viewform?usp=sf_link">E-Board Interest Form</a>
+            </div>
+        </div>
+    </nav>
+
+    <!--one page for every event, like event.html?day=2026-11-05. drawn by js/event.js-->
+    <main class="events-container" id="event-page">
+        <p><a href="events.html" class="back-link">All events</a></p>
+        <h1 class="section-header">Event</h1>
+        <noscript><p class="no-events">This page needs JavaScript. See our events on <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco">UBLinked</a>.</p></noscript>
+    </main>
+
+    <footer class="site-footer">
+        <h2 class="cyan-title">Where to Find Us</h2>
+        <p>Most events are in Baldy or Davis Hall on North Campus. Each event lists its room.</p>
+        <div class="footer-links">
+            <a href="https://www.instagram.com/ub.soco/"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://discord.gg/kH6CWuK8bK"><i class="fab fa-discord"></i> Discord</a>
+            <a href="https://buffalo.campuslabs.com/engage/organization/ubsoco"><i class="fas fa-users"></i> UBLinked</a>
+            <a href="mailto:ubsocietyandcomputing@gmail.com"><i class="fas fa-envelope"></i> Email us</a>
+            <a href="https://github.com/SameerJain/soco-website"><i class="fab fa-github"></i> Website code</a>
+        </div>
+    </footer>
+
+    <script src="js/events-data.js"></script>
+    <script src="js/events.js"></script>
+    <script src="js/event.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
