@@ -20,6 +20,7 @@ A modern informational website for the University at Buffalo Society and Computi
 ├── events.html             # Events listing page
 ├── team.html               # Team members page
 ├── news.html               # Tech news page
+├── news-feed.html          # Only the bot's stories, shown inside the club's Google Site
 ├── styles/                 # CSS files organized by component
 │   ├── reset.css           # CSS reset and variables
 │   ├── animations.css      # Animation keyframes
@@ -37,13 +38,15 @@ A modern informational website for the University at Buffalo Society and Computi
 └── js/
     ├── events-data.js      # Every event, newest first
     ├── events.js           # Draws the events, the next event and the countdown
+    ├── news.js             # Adds the stories SoCo Bot posted in Discord
     └── main.js             # Card glow and the phone menu
 ```
 
 ## Updating the site
 
 - **Events:** add a block to the top of `js/events-data.js`. The home page, the countdown and the semester lists update from the date.
-- **News:** copy a block in `news.html`.
+- **News:** stories that [SoCo Bot](https://github.com/SameerJain/soco-bot) posts in Discord show up by themselves. To add one of our own, copy a block in `news.html`.
+- **Google Site:** its news page shows `news-feed.html` from this site, so the bot's stories show up there too. Don't rename or delete that file.
 - **Menu and footer:** they are copied into all four pages, so change each one.
 
 ## CSS Structure
